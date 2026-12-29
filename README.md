@@ -1,5 +1,7 @@
 # Meus Livros Virtuais
 
+[![CI](https://github.com/GabrielLeandroSilva/meus-livros-virtuais/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielLeandroSilva/meus-livros-virtuais/actions/workflows/ci.yml)
+
 Estante virtual dos meus livros — app Android local (sideload, sem Play Store), feito para aprendizado de React Native.
 
 ## Capturas
@@ -47,6 +49,15 @@ cd android
 # saída: android\app\build\outputs\apk\release\app-release.apk
 ```
 Instalar: `adb install -r app-release.apk` (Depuração USB) ou copiar o arquivo e permitir "apps desconhecidos". Release assinado com debug keystore — vale para uso pessoal, não para Play Store.
+
+## Qualidade e testes
+
+```bash
+npm run typecheck  # tsc --noEmit
+npm test           # Vitest — validação Zod do cadastro (src/features/books/bookSchema.ts)
+```
+
+O workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) roda typecheck e testes em cada push/PR para `main` (Node 22). O build nativo do APK (Gradle) não roda no CI — fica local, conforme o passo a passo acima.
 
 ## Git
 - `main`, commits pequenos em português (conventional: `feat:`, `fix:`, `style:`).
