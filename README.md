@@ -2,6 +2,14 @@
 
 Estante virtual dos meus livros — app Android local (sideload, sem Play Store), feito para aprendizado de React Native.
 
+## Capturas
+
+Capturas reais do app Android (build release, banco SQLite local com 7 livros de exemplo):
+
+| Estante | Estatísticas | Detalhe |
+|---|---|---|
+| <img src="docs/screenshots/estante.png" width="260" alt="Tela Estante com 7 livros cadastrados" /> | <img src="docs/screenshots/estatisticas.png" width="260" alt="Tela de Estatísticas: 7 livros, 57% lidos, 2.145 páginas" /> | <img src="docs/screenshots/detalhe.png" width="260" alt="Tela de Detalhe do livro Clean Code" /> |
+
 ## Stack
 - Expo SDK 57 + TypeScript + Expo Router (`src/app/`: `index`, `form`, `book/[id]`, `stats`, `scan`)
 - Estilo: NativeWind (Tailwind) + Ionicons (`@expo/vector-icons`) — cor principal azul `primary #2563EB`
